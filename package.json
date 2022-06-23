@@ -4,10 +4,10 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "start": "live-server",
+    "start": "node init && live-server",
     "concat": "concat -o css/style.concat.css css/style.css css/general.css css/queries.css",
     "compress": "node-sass css/style.concat.css css/style.min.css --output-style compressed",
-    "build": "npm-run-all concat compress"
+    "build": "node init && npm-run-all concat compress"
   },
   "repository": {
     "type": "git",
